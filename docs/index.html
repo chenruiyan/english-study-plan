@@ -1,0 +1,626 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>职场英语 · 20 周练习</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5ef;color:#182e31;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1000px;margin:auto;padding:26px 20px 80px}
+header{padding:clamp(20px,4vw,44px);background:#103b3c;color:white;border-radius:20px}
+small,.tag{font:600 12px/1.55 ui-monospace,monospace;letter-spacing:1px;color:#14675a}
+header small{color:#bdeccc}
+h1,h2,h3,p{margin:0 0 10px}
+h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1px;margin-top:10px}
+h2{font-size:22px;line-height:1.35}
+h3{font-size:17px}
+header p{color:#e0ece5}
+a{color:#00665e;text-underline-offset:4px}
+section,details{border-radius:16px;border:1px solid #d8e0da;background:white;padding:22px;margin:14px 0}
+details{padding:14px 20px}
+summary{cursor:pointer;font-weight:700}
+details[open] summary{margin-bottom:14px}
+nav{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}
+nav a,button{font:inherit;font-size:14px;cursor:pointer;background:#e0ede6;border:none;padding:6px 12px;color:#124944;text-decoration:none;border-radius:9px}
+nav a:hover,button:hover{background:#c9e6d7}
+nav a.cur{background:#125449;color:white}
+aside{background:#f7efdc;padding:14px 18px;border-radius:10px;font-size:15px;margin:12px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{padding:13px 16px;background:#f1f5f1;border-radius:10px;overflow-wrap:anywhere}
+.tile a{display:block;font-weight:600}
+.en{font-size:17px;color:#00635c;font-weight:600}
+.muted,footer{color:#536768;font-size:14px}
+.line{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.agenda label{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #e6ebe7;align-items:flex-start;cursor:pointer}
+.agenda label:last-child{border:none}
+.agenda b{flex:0 0 100px;font-variant-numeric:tabular-nums}
+.agenda input{width:18px;height:18px;flex-shrink:0;margin:4px 0;accent-color:#00665e}
+.agenda input:checked~span{color:#607872;text-decoration:line-through}
+.agenda label.today{background:#fff5cf}
+li{margin-bottom:6px}
+ol,ul{padding-left:22px}
+.role{border-left:3px solid #edb35a;padding-left:14px;margin:16px 0;overflow-wrap:anywhere}
+.role p{margin:3px 0}
+.role small{margin-right:8px}
+.up{float:right;font-size:14px}
+progress{accent-color:#95d7b2;width:100%;height:8px}
+section{scroll-margin-top:12px}
+.score{font-weight:bold;color:#bdeccc}
+textarea{width:100%;font:inherit;border:1px solid #ceddd6;border-radius:9px;padding:8px 12px;margin-top:8px;resize:vertical}
+.week{padding:clamp(15px,3vw,28px)}
+@media(max-width:620px){main{padding:10px}
+section,details{padding:15px}
+.pair{grid-template-columns:1fr}
+.agenda b{flex-basis:61px;font-size:14px}
+.agenda label{gap:7px}
+nav{gap:6px}
+nav a{padding:6px 10px}
+body{font-size:15px}
+}
+@media print{nav,button,.up,footer{display:none}
+body{background:white;font-size:12px}
+main{padding:0}
+header{background:none}
+header,header small,header p{color:#182e31}
+.week{break-before:page;break-inside:avoid}
+details>*{display:block!important}
+}
+
+
+.tools {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+
+.tools button {font-weight:600;background:white;border:1px solid #c8d8cf}
+
+.tools button:hover {background:#deefdf}
+
+nav a.complete::after {content:' ✓'}
+
+.agenda label.today {border-radius:6px;box-shadow:inset 3px 0 #d89b2c;padding-left:8px}
+
+@media print { .tools,#storage {display:none}
+ }
+
+</style>
+<main id="top"><header><small>ENGLISH AT WORK　 /　 2026.12.26 — 2027.05.15</small><h1>职场英语 · 20 周练习</h1><p>全英语办公　｜　工作日 30 分钟，周六 60 分钟，周日 45 分钟</p>
+<div class="line"><span id="status" class="score">从周末摸底开始</span><a id="go" style="color:white" href="#start">打开当周 ↓</a></div><progress aria-label="打卡进度" value="0" max="141"></progress></header>
+<nav><a href="#start">摸底</a>
+<a href="#w1" title="和新同事认识">01</a>
+<a href="#w2" title="午饭和周末">02</a>
+<a href="#w3" title="听不清时怎么接话">03</a>
+<a href="#w4" title="从闲聊转入工作">04</a>
+<a href="#w5" title="每日站会">05</a>
+<a href="#w6" title="约时间和分工">06</a>
+<a href="#w7" title="开会听懂分歧">07</a>
+<a href="#w8" title="向同事求助">08</a>
+<a href="#w9" title="澄清需求">09</a>
+<a href="#w10" title="介绍自己的改动">10</a>
+<a href="#w11" title="有礼貌地提意见">11</a>
+<a href="#w12" title="处理反对意见">12</a>
+<a href="#w13" title="解释性能问题">13</a>
+<a href="#w14" title="解释技术取舍">14</a>
+<a href="#w15" title="跨团队协作">15</a>
+<a href="#w16" title="上线异常与通知">16</a>
+<a href="#w17" title="长周末后的闲聊">17</a>
+<a href="#w18" title="复盘与改进">18</a>
+<a href="#w19" title="模拟入职第一天">19</a>
+<a href="#w20" title="模拟完整工作日">20</a></nav>
+<div class="tools">
+  <button type="button" id="export">导出进度</button>
+  <button type="button" id="import">导入进度</button>
+  <input hidden type="file" accept=".json,application/json" id="backup">
+  <span id="message" role="status"></span>
+</div>
+<p class="muted" id="storage" role="status">打卡和笔记只保存在当前浏览器。换设备前请导出 JSON 备份，在新设备上导入并合并。备份含个人笔记，请妥善保管。</p>
+
+<section id="start"><small>START　/　12.26 – 12.27</small>
+<h2>先留一份自己的录音</h2>
+
+<div class="agenda">
+<label><input type="checkbox" id="d0"><b>12/26 周六</b><span>60 分钟　10 分钟录自我介绍和上个项目。20 分钟做下方盲听和核对。15 分钟阅读和复述。15 分钟设置 abceed，试一次对话。</span></label>
+<label><input type="checkbox" id="d1"><b>12/27 周日</b><span>45 分钟　10 分钟试词汇。15 分钟模拟和新同事午餐。10 分钟重听昨天漏掉的句子。10 分钟记录听对几项、能聊几轮、最常卡在哪里。</span></label>
+<textarea id="baseline" aria-label="起点记录" placeholder="起点记录 · 盲听 __/3　连续对话 __ 轮　我最想先解决……"></textarea></div>
+<p>听力选 <a href="https://learnenglish.britishcouncil.org/free-resources/listening/b1/making-decision" target="_blank" rel="noopener">Making a decision</a>。先答三个问题：哪两种做法在竞争？David 的顾虑是什么？团队怎么决定？</p>
+<details><summary>听完再看参考答案</summary>一种是先定好整体计划再开始，另一种是边做边调整。David 担心选错方向、浪费时间。团队最终决定先开始第一阶段，同时规划后续阶段，并为额外工作留出时间。David 仍有保留。每问能说出要点算 1 分。</details>
+<p>阅读选 <a target="_blank" rel="noopener" href="https://google.github.io/eng-practices/review/reviewer/comments.html">Google · How to write code review comments</a>。读到 Courtesy 末尾，关掉页面，用英语把一句生硬的评审意见改得更清楚。</p>
+<p class="muted">第一天保留原始录音。第 4、8、12、16、20 周用相同题目再录一次，并找一段没听过的材料测听力。熟悉的素材只用来练习。</p>
+</section>
+
+<details open><summary>abceed 怎么设置　/　只留三项常用功能</summary>
+<p><b>① 单词与短语。</b> 先在「教材 → Pro」看会员范围。找《金のフレーズ［増補改訂版］》，抽 30 个词听音自测。能马上听懂 26 个以上就把时间用在本周对话里想说却说不出的表达上。否则每天筛 10 个、最多留下 3 个。先「仕分け」，再用「音日」「日英」复习，视教材支持情况选。按当天、次日、3 天后、7 天后口头回想，能换场景造句才划掉。</p>
+<p><b>② 听力。</b> 本表的站外音频在原网页播放。用 abceed 内的材料时，优先找带「SWトレ」的教材，看稿同步读一遍，再遮稿慢半拍跟读。对话里只挑最难的 15–30 秒做两轮。最后关掉音频，用自己的话回应。</p>
+<p><b>③ 对话。</b> Pro 或 AI 英会话方案可用「フリートーク → オリジナル → シチュエーション作成」。自分の役 填 <i>a newly hired backend engineer</i>。AIの役 和 シチュエーションの説明 用各周英文。卡住先尝试换种说法，再开「会話のヒント」。回看反馈只改两句，立即再说一次。没有该功能可直接把角色和情境交给语伴。用虚构数据，别贴内部文档。</p>
+<p class="muted"><a href="https://www.abceed.com/" target="_blank" rel="noopener">会员功能</a>　<a href="https://globeejphelp.zendesk.com/hc/ja/articles/61353358187801--%E3%83%95%E3%83%AA%E3%83%BC%E3%83%88%E3%83%BC%E3%82%AF-%E3%82%B7%E3%83%81%E3%83%A5%E3%82%A8%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BD%9C%E6%88%90" target="_blank" rel="noopener">自定义情境</a>　<a href="https://globeejphelp.zendesk.com/hc/ja/articles/4415035500057" target="_blank" rel="noopener">词汇练习</a>　<a href="https://www.kadokawa.co.jp/product/322102001035/" target="_blank" rel="noopener">可选参考书 · バイリンガルITエンジニアの英語</a></p></details>
+<details><summary>怎么判断自己该练什么？</summary>
+<p>每周先用 1 倍速听 60–90 秒，抓主题、具体信息和说话者的态度或决定。只能回答 0–1 项就缩到 30 秒，或退回 <a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b1">B1</a>。连续两次答对三项就加长到 3–5 分钟，换口音或听未练过的片段。</p>
+<ul><li>看稿认识却听不出 → 截一小句听写，标出弱读、连读和重音，再跟读。</li><li>每句都懂，最后没记住 → 每个发言人只记态度和动作，不抄全文。</li><li>看稿也不懂 → 查最多三个影响理解的搭配。长句先圈出谁做什么，补回条件和例外。</li><li>脑中有答案却说不出 → 同一个意思分别讲 60 秒、40 秒、20 秒，每轮换词，最后让对方插话。</li></ul>
+<p>周末优先跟真人聊。事先请对方按正常语速、一次问一件事，聊完再指出两句最影响理解的地方。没有语伴就换 AI 角色再练。忙碌日保底 10 分钟，听 3 分钟、说 5 分钟、回想 2 个表达。漏一天就接着当天练。</p>
+<p>额外的泛听从 <a href="https://www.elllo.org/english/Mixer026/T034-CookEatOut.htm" target="_blank" rel="noopener">Where to eat</a>、<a href="https://www.elllo.org/english/talks/001TLKS/050-Mexico-Adrianna-Weekend-Plans.htm" target="_blank" rel="noopener">Weekend plans</a> 或 <a href="https://learnenglish.britishcouncil.org/free-resources/listening/b2" target="_blank" rel="noopener">B2 音频库</a> 选。听不完一集没关系。</p></details>
+<section class="week" id="w1"><a href="#top" class="up">目录 ↑</a><small>WEEK 01　 /　12/28 – 01/03　 ·　认识同事</small>
+<h2>和新同事认识</h2><p>说出你负责过的系统和一个工作外爱好，反问对方在做什么。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 60–90 秒</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b1/meeting-old-friend">Meeting an old friend ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/reading/b2/email-friend">An email from a friend ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a teammate I just met</p><p><small>シチュエーションの説明</small>We meet before a team call. Ask about my last role, then find a shared interest. Mention a hobby so I can ask about it. Ask one question at a time.</p></div>
+<p class="en">I used to work on backend services.<br>How did you get into that?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d2"><b>12/28 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 60–90 秒，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d3"><b>12/29 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d4"><b>12/30 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d5"><b>12/31 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d6"><b>01/01 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d7"><b>01/02 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d8"><b>01/03 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>45 秒自我介绍，脱稿回答两个追问。</aside>
+<textarea id="n1" aria-label="第1周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w2"><a href="#top" class="up">目录 ↑</a><small>WEEK 02　 /　01/04 – 01/10　 ·　认识同事</small>
+<h2>午饭和周末</h2><p>答应午餐邀请，提一个饮食偏好。聊一次周末出游，问对方最喜欢去哪里。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 60–90 秒</small><a target="_blank" rel="noopener" href="https://www.elllo.org/english/0651/T684-AJ-Lunch.htm">Lunch ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/reading/b1/travel-guide">A travel guide ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a coworker going out for lunch</p><p><small>シチュエーションの説明</small>Invite me to lunch. The first restaurant is full. Suggest an alternative and ask about my weekend. Ask one question at a time.</p></div>
+<p class="en">I’m up for that.<br>Do you have a go-to spot around here?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d9"><b>01/04 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 60–90 秒，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d10"><b>01/05 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d11"><b>01/06 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d12"><b>01/07 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d13"><b>01/08 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d14"><b>01/09 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d15"><b>01/10 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>聊满 3 分钟，至少两次根据刚听到的细节追问。</aside>
+<textarea id="n2" aria-label="第2周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w3"><a href="#top" class="up">目录 ↑</a><small>WEEK 03　 /　01/11 – 01/17　 ·　认识同事</small>
+<h2>听不清时怎么接话</h2><p>区分没听到的词和没理解的意图。只追问缺的那一点，最后复述时间。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 60–90 秒</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b1/phone-call-customer">A phone call from a customer ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/reading/b1/email-request-help">An email request for help ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a teammate requesting help</p><p><small>シチュエーションの説明</small>Ask for help with a report. Mention two dates quickly, then change one. Let me clarify the exact deadline and scope. Ask one question at a time.</p></div>
+<p class="en">I missed the last part.<br>Did you mean this Friday or next Friday?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d16"><b>01/11 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 60–90 秒，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d17"><b>01/12 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d18"><b>01/13 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d19"><b>01/14 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d20"><b>01/15 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d21"><b>01/16 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d22"><b>01/17 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>核对对象、要做的事和时间，发三行确认消息。</aside>
+<textarea id="n3" aria-label="第3周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w4"><a href="#top" class="up">目录 ↑</a><small>WEEK 04　 /　01/18 – 01/24　 ·　认识同事</small>
+<h2>从闲聊转入工作</h2><p>用两句话介绍自己喜欢的游戏。接住对方的话题，再自然切回今天的安排。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 60–90 秒</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b1/chatting-about-series">Chatting about a series ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/reading/b2/instant-messages">Instant messages ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a colleague waiting for a meeting</p><p><small>シチュエーションの説明</small>Chat about shows and games. Tell me about a show I have never seen. After a few turns, ask what I want to cover today. Ask one question at a time.</p></div>
+<p class="en">What have you been watching lately?<br>Shall we get started?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d23"><b>01/18 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 60–90 秒，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d24"><b>01/19 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d25"><b>01/20 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d26"><b>01/21 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d27"><b>01/22 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d28"><b>01/23 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d29"><b>01/24 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收并重录自我介绍，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>聊 5 分钟，主动追问两次，换一次话题。复测自我介绍。</aside>
+<textarea id="n4" aria-label="第4周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w5"><a href="#top" class="up">目录 ↑</a><small>WEEK 05　 /　01/25 – 01/31　 ·　跟上团队节奏</small>
+<h2>每日站会</h2><p>用昨天、今天、卡点讲清一次接口改动。把细节留给追问。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 1–2 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b2/creating-study-group">Creating a study group ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://www.atlassian.com/agile/scrum/standups">Standups ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a team lead running stand-up</p><p><small>シチュエーションの説明</small>Ask for my update. A test is failing and another team is waiting. Ask what help I need and when I will know more. Ask one question at a time.</p></div>
+<p class="en">I’ve narrowed it down to the cache.<br>I’m waiting on a review.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d30"><b>01/25 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 1–2 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d31"><b>01/26 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d32"><b>01/27 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d33"><b>01/28 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d34"><b>01/29 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d35"><b>01/30 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d36"><b>01/31 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>60 秒讲清进展、卡点和请求，之后用三行写下来。</aside>
+<textarea id="n5" aria-label="第5周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w6"><a href="#top" class="up">目录 ↑</a><small>WEEK 06　 /　02/01 – 02/07　 ·　跟上团队节奏</small>
+<h2>约时间和分工</h2><p>确认谁负责、哪天完成。临时撞会时提供两个备选时间并确认时区。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 1–2 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b2/office-party-planning">Office party planning ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/reading/b1/planning-event">Planning an event ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a colleague coordinating a demo</p><p><small>シチュエーションの説明</small>Arrange a demo with me. Reject the first time and ask who will prepare the test data. We work in different time zones. Ask one question at a time.</p></div>
+<p class="en">Could we move it back an hour?<br>I can take care of the demo.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d37"><b>02/01 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 1–2 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d38"><b>02/02 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d39"><b>02/03 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d40"><b>02/04 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d41"><b>02/05 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d42"><b>02/06 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d43"><b>02/07 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>说出最终时间、时区、分工，再写一条日历说明。</aside>
+<textarea id="n6" aria-label="第6周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w7"><a href="#top" class="up">目录 ↑</a><small>WEEK 07　 /　02/08 – 02/14　 ·　跟上团队节奏</small>
+<h2>开会听懂分歧</h2><p>听出谁支持尽早开工、谁担心返工。把争议换成先发布还是先补测试。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 1–2 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b1/making-decision">Making a decision ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://www.atlassian.com/agile/scrum/sprint-planning">Sprint planning ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a project manager</p><p><small>シチュエーションの説明</small>I want to start a pilot now. You want a complete plan first. Challenge one assumption and ask me to propose a compromise. Ask one question at a time.</p></div>
+<p class="en">I see your point.<br>What if we start with a small pilot?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d44"><b>02/08 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 1–2 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d45"><b>02/09 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d46"><b>02/10 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d47"><b>02/11 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d48"><b>02/12 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d49"><b>02/13 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d50"><b>02/14 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>不看稿复述双方意见、最终决定和保留意见。复测用新片段。</aside>
+<textarea id="n7" aria-label="第7周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w8"><a href="#top" class="up">目录 ↑</a><small>WEEK 08　 /　02/15 – 02/21　 ·　跟上团队节奏</small>
+<h2>向同事求助</h2><p>讲清预期、现象、已经做过的排查和希望得到的具体帮助。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 1–2 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b2/getting-advice">Getting advice ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://www.atlassian.com/team-playbook/plays/working-agreements">Working agreements ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a senior backend engineer</p><p><small>シチュエーションの説明</small>I cannot reproduce a bug locally. Ask what I have tried. Offer a vague suggestion and let me ask for specifics. Ask one question at a time.</p></div>
+<p class="en">I can reproduce it in staging.<br>Could you walk me through that?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d51"><b>02/15 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 1–2 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d52"><b>02/16 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d53"><b>02/17 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d54"><b>02/18 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d55"><b>02/19 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d56"><b>02/20 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d57"><b>02/21 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收并重录自我介绍，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>90 秒内讲明问题，听完建议后确认下一步和负责人。</aside>
+<textarea id="n8" aria-label="第8周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w9"><a href="#top" class="up">目录 ↑</a><small>WEEK 09　 /　02/22 – 02/28　 ·　讨论工程方案</small>
+<h2>澄清需求</h2><p>把「导出更快」拆成用户、数据量和等待时间。用普通词复述达成的标准。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 2–3 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b2/business-interview">A business interview ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://www.atlassian.com/agile/project-management/user-stories">User stories ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a product manager</p><p><small>シチュエーションの説明</small>Ask me to make exports faster. Keep the request vague until I ask about users, data size and acceptable wait time. Ask one question at a time.</p></div>
+<p class="en">Who is this for?<br>What would count as fast enough?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d58"><b>02/22 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 2–3 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d59"><b>02/23 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d60"><b>02/24 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d61"><b>02/25 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d62"><b>02/26 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d63"><b>02/27 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d64"><b>02/28 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>主动问三个问题，最后讲出一句可验证的验收条件。</aside>
+<textarea id="n9" aria-label="第9周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w10"><a href="#top" class="up">目录 ↑</a><small>WEEK 10　 /　03/01 – 03/07　 ·　讨论工程方案</small>
+<h2>介绍自己的改动</h2><p>挑一个熟悉的 Java 改动，开头先讲用户得到什么，再讲实现和测试。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 2–3 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b2/design-presentation">A design presentation ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://google.github.io/eng-practices/review/developer/cl-descriptions.html">Writing good CL descriptions ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a reviewer unfamiliar with my service</p><p><small>シチュエーションの説明</small>Ask me to explain a small change to a Java service. Interrupt once to ask why it matters, then ask how I tested it. Ask one question at a time.</p></div>
+<p class="en">This change prevents duplicate requests.<br>I’ve added a test for that.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d65"><b>03/01 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 2–3 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d66"><b>03/02 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d67"><b>03/03 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d68"><b>03/04 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d69"><b>03/05 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d70"><b>03/06 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d71"><b>03/07 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>先用 30 秒讲给产品经理，再用 90 秒讲给工程师。</aside>
+<textarea id="n10" aria-label="第10周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w11"><a href="#top" class="up">目录 ↑</a><small>WEEK 11　 /　03/08 – 03/14　 ·　讨论工程方案</small>
+<h2>有礼貌地提意见</h2><p>对循环里反复调用 API 的代码提意见，区分必须改和可选优化。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 2–3 分钟</small><a target="_blank" rel="noopener" href="https://stackoverflow.blog/2025/10/03/one-is-not-the-loneliest-number-for-api-calls/">API calls · Stack Overflow ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://google.github.io/eng-practices/review/reviewer/comments.html">How to write code review comments ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>the author of a pull request</p><p><small>シチュエーションの説明</small>My code calls an API in a loop. Ask me whether my concern should block the merge. Explain that batching adds complexity. Ask one question at a time.</p></div>
+<p class="en">Could we batch these calls?<br>This can wait for a follow-up.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d72"><b>03/08 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 2–3 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d73"><b>03/09 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d74"><b>03/10 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d75"><b>03/11 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d76"><b>03/12 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d77"><b>03/13 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d78"><b>03/14 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>写一条要求修改和一条可选建议，能口头解释两者差别。</aside>
+<textarea id="n11" aria-label="第11周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w12"><a href="#top" class="up">目录 ↑</a><small>WEEK 12　 /　03/15 – 03/21　 ·　讨论工程方案</small>
+<h2>处理反对意见</h2><p>先复述同事不想拆 PR 的理由，再提出妥协。聊完确认留下的技术债。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 2–3 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/c1/challenges-work">Challenges at work ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://google.github.io/eng-practices/review/reviewer/pushback.html">Handling pushback ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a colleague who disagrees with me</p><p><small>シチュエーションの説明</small>You want to merge a large PR today. I want to split it. Defend your deadline, then ask me what can safely wait. Ask one question at a time.</p></div>
+<p class="en">If I understand you correctly, …<br>Here’s where I’m concerned.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d79"><b>03/15 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 2–3 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d80"><b>03/16 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d81"><b>03/17 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d82"><b>03/18 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d83"><b>03/19 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d84"><b>03/20 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d85"><b>03/21 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收并重录自我介绍，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>对谈 8 分钟，准确复述对方理由，再给出折中方案。</aside>
+<textarea id="n12" aria-label="第12周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w13"><a href="#top" class="up">目录 ↑</a><small>WEEK 13　 /　03/22 – 03/28　 ·　跨团队沟通</small>
+<h2>解释性能问题</h2><p>选一张想象中的监控图。分清看到的现象、推测和需要验证的信息。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://stackoverflow.blog/2026/05/15/observability-and-human-intuition-in-an-ai-world">Observability · Stack Overflow ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://sre.google/sre-book/monitoring-distributed-systems/">Monitoring distributed systems ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>an on-call teammate</p><p><small>シチュエーションの説明</small>Latency has doubled since the last release. Ask what we actually know and what evidence would rule out the database. Ask one question at a time.</p></div>
+<p class="en">We saw a spike in latency.<br>We haven’t ruled out the database yet.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d86"><b>03/22 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d87"><b>03/23 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d88"><b>03/24 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d89"><b>03/25 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d90"><b>03/26 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d91"><b>03/27 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d92"><b>03/28 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>2 分钟讲清变化、影响和下一项检查，别把推测当结论。</aside>
+<textarea id="n13" aria-label="第13周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w14"><a href="#top" class="up">目录 ↑</a><small>WEEK 14　 /　03/29 – 04/04　 ·　跨团队沟通</small>
+<h2>解释技术取舍</h2><p>先讲为什么要有保护措施，再讲它可能带来的副作用。把重试机制说给非工程师听。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://stackoverflow.blog/2025/01/31/feature-flags-theory-meets-reality/">Feature flags · Stack Overflow ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/">Timeouts, retries, and backoff with jitter ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a product manager without an engineering background</p><p><small>シチュエーションの説明</small>Ask why we cannot just retry every failed request. Push for a simple example and ask what the downside is. Ask one question at a time.</p></div>
+<p class="en">The upside is faster recovery.<br>The trade-off is extra load.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d93"><b>03/29 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d94"><b>03/30 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d95"><b>03/31 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d96"><b>04/01 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d97"><b>04/02 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d98"><b>04/03 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d99"><b>04/04 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>给出两个选择、一条风险和一个建议。全程不用未解释的缩写。</aside>
+<textarea id="n14" aria-label="第14周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w15"><a href="#top" class="up">目录 ↑</a><small>WEEK 15　 /　04/05 – 04/11　 ·　跨团队沟通</small>
+<h2>跨团队协作</h2><p>分辨谁能作决定、谁有其他优先事项。明确自己能承诺的部分。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/c1/project-management-meeting">A project management meeting ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/reading/b2/cultural-expectations-leadership">Cultural expectations and leadership ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a lead from another team</p><p><small>シチュエーションの説明</small>You need our API next week, but my team has a release. Ask me to negotiate scope, ownership and the next check-in. Ask one question at a time.</p></div>
+<p class="en">We can commit to the first part.<br>Who’s taking the lead on this?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d100"><b>04/05 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d101"><b>04/06 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d102"><b>04/07 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d103"><b>04/08 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d104"><b>04/09 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d105"><b>04/10 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d106"><b>04/11 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>听完整理分工表，口头确认两项承诺和一项未决问题。</aside>
+<textarea id="n15" aria-label="第15周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w16"><a href="#top" class="up">目录 ↑</a><small>WEEK 16　 /　04/12 – 04/18　 ·　跨团队沟通</small>
+<h2>上线异常与通知</h2><p>先讲影响范围，说明暂时措施和下次更新时间。未知的恢复时间不乱猜。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://stackoverflow.blog/2025/10/24/your-runbooks-are-obsolete-in-the-age-of-agents">Runbooks · Stack Overflow ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://www.atlassian.com/incident-management/incident-communication">Incident communication ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a support lead during an incident</p><p><small>シチュエーションの説明</small>A release has delayed reports for some customers. Ask for an ETA that I do not have. Ask what you can tell customers now. Ask one question at a time.</p></div>
+<p class="en">Reports are running behind.<br>I’ll update you in 20 minutes.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d107"><b>04/12 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d108"><b>04/13 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d109"><b>04/14 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d110"><b>04/15 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d111"><b>04/16 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d112"><b>04/17 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d113"><b>04/18 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收并重录自我介绍，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>45 秒口头通知，追问后用四行消息同步已知和未知信息。</aside>
+<textarea id="n16" aria-label="第16周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w17"><a href="#top" class="up">目录 ↑</a><small>WEEK 17　 /　04/19 – 04/25　 ·　入职模拟</small>
+<h2>长周末后的闲聊</h2><p>讲一个旅行中计划被打乱的小故事，回应对方的故事，避免连续审问。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/c1/catching-after-trip">Catching up after a trip ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/reading/b2/work-life-balance">Work–life balance ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a teammate returning from a trip</p><p><small>シチュエーションの説明</small>Tell me a short story about a trip that went wrong. Let me react, then ask about a trip of mine. Change the topic once. Ask one question at a time.</p></div>
+<p class="en">How did that turn out?<br>That reminds me of a trip I took.</p>
+<div class="agenda">
+<label><input type="checkbox" id="d114"><b>04/19 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d115"><b>04/20 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d116"><b>04/21 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d117"><b>04/22 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d118"><b>04/23 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d119"><b>04/24 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d120"><b>04/25 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>自然聊 8 分钟，至少一次接住对方的情绪，一次分享相似经历。</aside>
+<textarea id="n17" aria-label="第17周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w18"><a href="#top" class="up">目录 ↑</a><small>WEEK 18　 /　04/26 – 05/02　 ·　入职模拟</small>
+<h2>复盘与改进</h2><p>把「某人忘了测试」改成流程哪里缺了检查。约定负责人和验证办法。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://stackoverflow.blog/2026/03/19/building-a-global-engineering-team-netlify/">Global teams · Stack Overflow ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://sre.google/sre-book/postmortem-culture/">Postmortem culture ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a facilitator in a retrospective</p><p><small>シチュエーションの説明</small>A change broke an export job. Ask what made this easy to miss. Challenge a vague action item and ask who will own it. Ask one question at a time.</p></div>
+<p class="en">Our checks didn’t cover this case.<br>How will we know it worked?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d121"><b>04/26 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d122"><b>04/27 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d123"><b>04/28 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d124"><b>04/29 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d125"><b>04/30 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d126"><b>05/01 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d127"><b>05/02 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>主持 10 分钟复盘，提出一项具体改进并确认复查时间。</aside>
+<textarea id="n18" aria-label="第18周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w19"><a href="#top" class="up">目录 ↑</a><small>WEEK 19　 /　05/03 – 05/09　 ·　入职模拟</small>
+<h2>模拟入职第一天</h2><p>串起认识同事、午餐、申请权限、确认第一个小任务。提醒对方你不熟悉团队缩写。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://www.elllo.org/english/0601/T649-Keiko-JapanTips.htm">Travel tips for Japan ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://google.github.io/eng-practices/review/developer/small-cls.html">Small CLs ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>my onboarding buddy</p><p><small>シチュエーションの説明</small>It is my first day. Start with small talk, then assign a small change using an unfamiliar acronym. Leave out one setup step so I can ask about it. Ask one question at a time.</p></div>
+<p class="en">I’m still getting up to speed.<br>Where can I find the setup guide?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d128"><b>05/03 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d129"><b>05/04 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d130"><b>05/05 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d131"><b>05/06 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d132"><b>05/07 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d133"><b>05/08 周六</b><span>60 分钟　15 分钟泛听新片段，25 分钟和真人或 AI 对话（先闲聊，再用本周场景），10 分钟回听自己的回答，10 分钟重说。</span></label>
+<label><input type="checkbox" id="d134"><b>05/09 周日</b><span>45 分钟　10 分钟复习本周词组，15 分钟用陌生片段听后复述，15 分钟完成本周验收，5 分钟做记录。</span></label></div>
+<aside><b>本周验收　</b>进行 15 分钟模拟入职，结束时说清下一步、找谁以及去哪里查。</aside>
+<textarea id="n19" aria-label="第19周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<section class="week" id="w20"><a href="#top" class="up">目录 ↑</a><small>WEEK 20　 /　05/10 – 05/15　 ·　入职模拟</small>
+<h2>模拟完整工作日</h2><p>用新材料盲听，再重录第一天的自我介绍。准备好三句救场表达，最后一天轻量收尾。</p>
+<div class="pair">
+<div class="tile"><small>LISTEN　/　听 3–5 分钟</small><a target="_blank" rel="noopener" href="https://learnenglish.britishcouncil.org/free-resources/listening/b1/team-meeting-about-diversity">A team meeting about diversity ↗</a></div>
+<div class="tile"><small>READ　/　读一小节</small><a target="_blank" rel="noopener" href="https://google.github.io/eng-practices/review/reviewer/standard.html">The standard of code review ↗</a></div></div>
+<div class="role"><p><small>AIの役</small>a teammate on my first project</p><p><small>シチュエーションの説明</small>Start with weekend plans. Ask for my update, challenge my recommendation, then change the deadline. Let me recap our agreement before we finish. Ask one question at a time.</p></div>
+<p class="en">Let me make sure I’ve got this right.<br>Is there anything I missed?</p>
+<div class="agenda">
+<label><input type="checkbox" id="d135"><b>05/10 周一</b><span>5 分钟复习词组。10 分钟盲听听力材料中的 3–5 分钟，再对照原稿。15 分钟用自己的话复述，回答「如果是我会怎么说」。</span></label>
+<label><input type="checkbox" id="d136"><b>05/11 周二</b><span>5 分钟回想昨天的词组。10 分钟读一小节本周文章，只查影响理解的词。15 分钟合上文章，讲给同事听，再写 3 行 Slack 消息。</span></label>
+<label><input type="checkbox" id="d137"><b>05/12 周三</b><span>5 分钟听音回想。10 分钟听写最难的两句，看稿同步读、遮稿跟读。15 分钟练本周角色，第一次先不用提示。</span></label>
+<label><input type="checkbox" id="d138"><b>05/13 周四</b><span>5 分钟把例句换成自己的情境。10 分钟读下一段或重读例子。15 分钟模拟同事质疑你的看法，先复述再回应。</span></label>
+<label><input type="checkbox" id="d139"><b>05/14 周五</b><span>5 分钟只复习。10 分钟听一段没听过的生活对话。15 分钟从周末计划聊起，接一个细节、说自己的经历、再追问。</span></label>
+<label><input type="checkbox" id="d140"><b>05/15 周六</b><span>45 分钟收尾　20 分钟完成本周模拟，10 分钟对比起点录音，10 分钟复习卡住的表达，5 分钟准备入职问题。</span></label></div>
+<aside><b>本周验收　</b>完成聊天、汇报、讨论、总结四段，记录下周要主动问同事的三个问题。</aside>
+<textarea id="n20" aria-label="第20周记录" placeholder="盲听 __/3　脱稿对话 __ 分钟　最想重说的一句英文……"></textarea>
+</section>
+
+<footer><a href="https://github.com/chenruiyan/english-study-plan">GitHub 仓库</a>　站外音频和文章需要联网，版权归对应作者所有。勾选和笔记不会上传，清除浏览器数据可能丢失记录。</footer></main>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const fields = [...document.querySelectorAll('input[type=checkbox], textarea')];
+const days = fields.filter(field => field.type === 'checkbox');
+const storageKey = 'english-study-plan:2026-12:';
+const format = 'english-study-plan:2026-12:v1';
+const fieldValue = field => field.type === 'checkbox' ? field.checked : field.value;
+function setField(field, value) {
+  if (field.type === 'checkbox') field.checked = value;
+  else field.value = value;
+}
+function warn() {
+  $('#storage').textContent = '当前浏览器无法保存部分记录，请在离开前导出备份。';
+}
+function save(field) {
+  try {
+    localStorage.setItem(storageKey + field.id, JSON.stringify(fieldValue(field)));
+  } catch { warn(); }
+}
+function update() {
+  const done = days.filter(box => box.checked).length;
+  $('progress').max = days.length;
+  $('progress').value = done;
+  $('#status').textContent = '已完成 ' + done + ' / ' + days.length + ' 天';
+  for (const anchor of document.querySelectorAll('nav a')) {
+    const section = $(anchor.hash);
+    const complete = [...section.querySelectorAll('input[type=checkbox]')].every(b => b.checked);
+    anchor.classList.toggle('complete', complete);
+  }
+}
+for (const field of fields) {
+  try {
+    const val = JSON.parse(localStorage.getItem(storageKey + field.id));
+    if (typeof val === typeof fieldValue(field)) setField(field, val);
+  } catch { warn(); }
+  field.addEventListener('input', () => { save(field); update(); });
+}
+update();
+function setToday() {
+  const date = new Date();
+  const midnight = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
+  const offset = (midnight - Date.UTC(2026, 11, 26)) / 86400000;
+  const box = days[Math.max(0, Math.min(days.length - 1, offset))];
+  const section = box.closest('section');
+  const link = '#' + section.id;
+  $('.today')?.classList.remove('today');
+  $('nav .cur')?.classList.remove('cur');
+  if (days[offset]) box.parentElement.classList.add('today');
+  $('#go').href = link;
+  $('#go').textContent = (offset < 0 ? '开始练习' : days[offset] ? '本周练习' : '最后一周') + ' ↓';
+  $('nav a[href="' + link + '"]').classList.add('cur');
+}
+setToday();
+document.addEventListener('visibilitychange', () => { if (!document.hidden) setToday(); });
+window.addEventListener('storage', event => {
+  if (!event.key?.startsWith(storageKey)) return;
+  const field = fields.find(el => storageKey + el.id === event.key);
+  if (!field) return;
+  try {
+    const value = JSON.parse(event.newValue);
+    if (typeof value === typeof fieldValue(field)) setField(field, value);
+    update();
+  } catch { warn(); }
+});
+
+// Only the plan's own fields are included. Imported notes are assigned as plain text.
+function snapshot() {
+  return { format, data: Object.fromEntries(fields.map(el => [el.id, fieldValue(el)])) };
+}
+function mergedFields(backup) {
+  if (!backup || backup.format !== format || !backup.data || Array.isArray(backup.data)
+      || typeof backup.data !== 'object') throw new Error('File format');
+  const values = backup.data;
+  const incoming = fields.filter(el => Object.hasOwn(values, el.id));
+  if (!incoming.length || incoming.some(el => typeof values[el.id] !== typeof fieldValue(el)))
+    throw new Error('Invalid entry');
+  return incoming.map(el => {
+    const old = fieldValue(el), value = values[el.id];
+    if (typeof old === 'boolean') return [el, old || value];
+    if (!old || old === value || value.startsWith(old + '\n\n')) return [el, value];
+    if (!value || old.endsWith('\n\n' + value) || old.startsWith(value + '\n\n')) return [el, old];
+    return [el, old + '\n\n' + value];
+  });
+}
+$('#export').addEventListener('click', () => {
+  const file = new Blob([JSON.stringify(snapshot(), null, 2)], { type: 'application/json' });
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(file);
+  link.download = 'english-progress-' + new Date().toISOString().slice(0, 10) + '.json';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+});
+$('#import').addEventListener('click', () => $('#backup').click());
+$('#backup').addEventListener('change', async event => {
+  const file = event.target.files[0];
+  if (!file) return;
+  event.target.value = '';
+  try {
+    const pairs = mergedFields(JSON.parse(await file.text()));
+    if (!confirm('合并此备份？已打卡日期会保留，不同的笔记将追加到原文后。')) return;
+    for (const [el, value] of pairs) {
+      setField(el, value);
+      save(el);
+    }
+    update();
+    $('#message').textContent = '已合并备份。';
+  } catch { $('#message').textContent = '文件无法读取，请选择本计划导出的 JSON 备份。'; }
+});
+</script>
+</html>
